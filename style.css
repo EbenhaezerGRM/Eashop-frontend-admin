@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@import "@fontsource/poppins/latin-400.css";
+@import "@fontsource/poppins/latin-500.css";
+@import "@fontsource/poppins/latin-600.css";
+@import "@fontsource/poppins/latin-700.css";
+
+@theme {
+  --font-poppins: "Poppins", sans-serif;
+
+  --color-primary-text: #3e2e1e;
+  --color-background: #ffffff;
+  --color-button: #cac8c3;
+  --color-button-hover: #eae9e5;
+  --color-accent: #eae9e5;
+}
+
+:root {
+  font-family: var(--font-poppins);
+  color: var(--color-primary-text);
+  background-color: var(--color-background);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--color-background);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button:enabled {
+  cursor: pointer;
+}
